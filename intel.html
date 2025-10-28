@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdulkhaliq | Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --brand:#22d3ee;
+      --brand-2:#a78bfa;
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family:Poppins, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
+      color:var(--text);
+      background:
+        linear-gradient(180deg, rgba(15,23,42,0.9), rgba(15,23,42,0.95)),
+        url('https://www.uthm.edu.my/images/galeri-kampus/uthm-campus-main-building.jpg') center / cover no-repeat fixed;
+    }
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(10px);
+      background:linear-gradient(180deg, #0f172acc 0%, #0f172a88 70%, transparent 100%);
+      border-bottom:1px solid #ffffff14;
+    }
+    .nav{max-width:1100px; margin:auto; padding:14px 20px; display:flex; align-items:center; gap:18px;}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.5px}
+    .brand img{height:38px; border-radius:8px}
+    .brand b{color:var(--brand)}
+    .nav a{color:var(--text); text-decoration:none; padding:10px 14px; border-radius:999px; font-weight:500; opacity:.9}
+    .nav a:hover{background:#ffffff14}
+    .spacer{flex:1}
+    .cta{background:linear-gradient(90deg, var(--brand), var(--brand-2)); color:#0b1227; font-weight:700}
+
+    .container{max-width:1100px; margin:auto; padding:32px 20px}
+    section{scroll-margin-top:90px}
+    .hero{display:grid; grid-template-columns: 1.1fr .9fr; gap:28px; align-items:center; padding:18px 0 8px}
+    .card{background:linear-gradient(180deg, #0b1227, #0a1125); border:1px solid #ffffff12; border-radius:var(--radius); box-shadow:0 10px 30px #00000055;}
+    .hero .intro{padding:32px}
+    .eyebrow{color:var(--muted); font-weight:600; letter-spacing:.12em; text-transform:uppercase; font-size:12px}
+    h1{font-size:40px; line-height:1.15; margin:10px 0 12px}
+    .lead{color:#d1d5db; font-size:18px}
+    .hero .stats{display:flex; gap:14px; margin-top:18px; flex-wrap:wrap}
+    .pill{background:#ffffff10; padding:8px 12px; border-radius:999px; font-size:13px; color:#cbd5e1}
+    .hero .photo{aspect-ratio:4/3; border-radius:var(--radius); overflow:hidden}
+    .hero .photo img{width:100%; height:100%; object-fit:cover; display:block}
+
+    .grid{display:grid; grid-template-columns:repeat(12,1fr); gap:20px}
+    .col-8{grid-column:span 8}
+    .col-4{grid-column:span 4}
+    .col-6{grid-column:span 6}
+    .p-24{padding:24px}
+    .heading{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px}
+    .heading h2{margin:0; font-size:26px}
+    .muted{color:var(--muted)}
+    .list{display:grid; gap:10px; margin:10px 0 0; padding:0; list-style:none}
+    .list li{background:#0e1630; border:1px solid #ffffff10; padding:12px 14px; border-radius:14px}
+
+    footer{border-top:1px solid #ffffff14; margin-top:40px}
+    .footer-inner{max-width:1100px; margin:auto; padding:24px 20px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; align-items:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}h1{font-size:34px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <img src="uthmlogo.png">
+        Abdulkhaliq <b>Mohamed</b> Ahmed
+      </div>
+      <a href="#biodata">Biodata</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#campus-life">Campus Life</a>
+      <div class="spacer"></div>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="container hero">
+    <div class="card intro">
+      <div class="eyebrow">Personal Website • UTHM</div>
+      <h1>Hello! I'm Abdulkhaliq — Computer Science (Information Security) student.</h1>
+      <p class="lead">Welcome to my mini-site for the HTML & CSS lab. Use the navigation links to jump to my <b>Biodata</b>, <b>Hobbies</b>, and <b>Campus Life</b> sections.</p>
+      <div class="hero stats">
+        <span class="pill">Year: Semester 4</span>
+        <span class="pill">Program: B.CompSc (Information Security)</span>
+        <span class="pill">University: UTHM</span>
+      </div>
+    </div>
+    <div class="photo card">
+      <img alt="Campus hero" src="abdul.jpg" />
+    </div>
+  </section>
+
+  <section id="biodata" class="container">
+    <div class="grid">
+      <div class="card p-24 col-8">
+        <div class="heading">
+          <h2>Biodata</h2>
+          <a class="pill" href="#top">Back to top ↑</a>
+        </div>
+        <ul class="list">
+          <li><b>Full Name:</b> Abdulkhaliq Mohamed Ahmed</li>
+          <li><b>Student ID:</b> BI230088</li>
+          <li><b>Programme:</b> Bachelor of Computer Science (Information Security)</li>
+          <li><b>University:</b> Universiti Tun Hussein Onn Malaysia (UTHM)</li>
+          <li><b>Email:</b> <a href="mailto:abdukhaluqmohamed@gmail.com">abdukhaluqmohamed@gmail.com</a></li>
+          <li><b>Phone:</b> +60 11-2345 6789</li>
+          <li><b>Address:</b> Parit Raja, Batu Pahat, Johor</li>
+          <li><b>Skills:</b> HTML, CSS, Arduino, Problem-solving, Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies" class="container">
+    <div class="card p-24">
+      <div class="heading">
+        <h2>My Hobbies</h2>
+        <a class="pill" href="#biodata">← Biodata</a>
+      </div>
+      <ul class="list">
+        <li><b>Basketball:</b> My favorite way to stay active and build teamwork after classes.</li>
+        <li><b>Coding & Electronics:</b> Mini Arduino projects and simple web apps.</li>
+        <li><b>Reading:</b> Tech blogs and communication systems articles.</li>
+        <li><b>Music & Podcasts:</b> Focus playlists and engineering podcasts while studying.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="campus-life" class="container">
+    <div class="card p-24">
+      <div class="heading">
+        <h2>Campus Life Moments</h2>
+        <a class="pill" href="#hobbies">← Hobbies</a>
+      </div>
+      <div class="list">
+        <li>Joined group projects and lab activities to strengthen teamwork and technical skills.</li>
+        <li>Enjoyed evening basketball sessions with friends as a fun way to relax.</li>
+        <li>Participated in UTHM tech events, workshops, and coding challenges.</li>
+        <li>Spent study hangouts at the library and campus café during exam seasons.</li>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <div class="grid">
+      <div class="card p-24 col-6">
+        <h2>Contact</h2>
+        <p class="muted">Reach out anytime for collaboration or academic discussions.</p>
+        <ul class="list">
+          <li><b>Email:</b> <a href="mailto:abdukhaluqmohamed@gmail.com">abdukhaluqmohamed@gmail.com</a></li>
+          <li><b>Phone:</b> +60 11-2345 6789</li>
+          <li><b>Location:</b> Batu Pahat, Johor</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Abdulkhaliq M. Ahmed | Universiti Tun Hussein Onn Malaysia</span>
+      <a class="pill" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
